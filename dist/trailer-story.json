@@ -82,5 +82,12 @@
     "body": "Вам скоро возвращаться домой.\nПогуляйте в последний раз.",
     "reward": "",
     "image": "assets/trailer-story/12_5-1_skoro_domoy.png"
+  },
+  {
+    "id": "13_intro4",
+    "title": "Интро 4 · Помоги странникам",
+    "body": "Помоги странникам найти путь",
+    "reward": "",
+    "image": "assets/trailer-story/13_intro4.png"
   }
 ]
